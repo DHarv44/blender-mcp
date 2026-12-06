@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.token
+*.blend1
+.venv/
+.env
+.DS_Store
+Thumbs.db
